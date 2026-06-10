@@ -57,6 +57,9 @@ Validate your trained model and results:
 python validate_renderer.py
 ```
 
+#### Pretrain Weights
+
+https://openxlab.org.cn/datasets/hello3x3/StaMo/tree/main/VLA.2_1024
 
 ## 📚 Citation
 
