@@ -59,7 +59,10 @@ python validate_renderer.py
 
 #### Pretrain Weights
 
-https://openxlab.org.cn/datasets/hello3x3/StaMo/tree/main/VLA.2_1024
+DROID+LIBERO
+[https://openxlab.org.cn/datasets/hello3x3/StaMo/tree/main/VLA.2_1024](https://openxlab.org.cn/datasets/hello3x3/StaMo/tree/main/VLA.2_256)
+LIBERO only
+https://openxlab.org.cn/datasets/hello3x3/StaMo/tree/main/libero.2_1024
 
 ## 📚 Citation
 
